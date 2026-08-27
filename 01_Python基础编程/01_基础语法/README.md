@@ -11,9 +11,9 @@
 ## 学习顺序
 
 1. 阅读 `print` 的参数和变量赋值示例。
-2. 运行 `01_基础语法_参考.ipynb`。
+2. 运行 `01_基础语法.ipynb`。
 3. 完成 `assignment_01_basics.py` 的 `format_profile`。
-4. 运行 `python -m pytest 01_基础语法/test_assignment_01_basics.py -q`。
+4. 运行 `python -m pytest 01_基础语法/test_assignment_01_basics.py -q`，目标 2 项测试。
 
 ## 作业契约
 

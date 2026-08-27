@@ -6,10 +6,10 @@
 
 ## 学习顺序
 
-1. 运行 `05_AI数学基础_参考.ipynb`。
+1. 运行 `05_AI数学基础.ipynb`。
 2. 手算一次 `y=(w-3)^2` 的梯度。
 3. 完成梯度下降和二维线性前向计算。
-4. 运行 `python -m pytest 05_AI数学基础/test_assignment_05_math.py -q`。
+4. 运行 `python -m pytest 05_AI数学基础/test_assignment_05_math.py -q`，目标 2 项测试。
 
 ## 作业契约
 

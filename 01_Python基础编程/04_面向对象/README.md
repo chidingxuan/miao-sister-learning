@@ -6,10 +6,10 @@
 
 ## 学习顺序
 
-1. 运行 `04_面向对象_参考.ipynb`，观察 `self`、初始化方法和方法调用。
+1. 运行 `04_面向对象.ipynb`，观察 `self`、初始化方法和方法调用。
 2. 区分“账户余额”这一状态与“存款、取款”这些行为。
 3. 完成 `BankAccount`。
-4. 运行 `python -m pytest 04_面向对象/test_assignment_04_oop.py -q`。
+4. 运行 `python -m pytest 04_面向对象/test_assignment_04_oop.py -q`，目标 2 项测试。
 
 ## 作业契约
 

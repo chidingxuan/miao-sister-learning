@@ -6,10 +6,10 @@
 
 ## 学习顺序
 
-1. 运行 `03_流程控制与函数_参考.ipynb`。
+1. 运行 `03_流程控制与函数.ipynb`。
 2. 对照示例理解外层循环和内层循环的职责。
 3. 完成乘法表和阶乘函数。
-4. 运行 `python -m pytest 03_流程控制与函数/test_assignment_03_control.py -q`。
+4. 运行 `python -m pytest 03_流程控制与函数/test_assignment_03_control.py -q`，目标 2 项测试。
 
 ## 作业契约
 

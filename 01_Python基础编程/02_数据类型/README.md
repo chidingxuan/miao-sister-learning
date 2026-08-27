@@ -6,10 +6,10 @@
 
 ## 学习顺序
 
-1. 运行 `02_数据类型_参考.ipynb`，观察索引、切片和增删改查。
+1. 运行 `02_数据类型.ipynb`，观察索引、切片和增删改查。
 2. 思考列表与字典分别适合保存什么信息。
 3. 完成 `summarize_scores`。
-4. 运行 `python -m pytest 02_数据类型/test_assignment_02_types.py -q`。
+4. 运行 `python -m pytest 02_数据类型/test_assignment_02_types.py -q`，目标 2 项测试。
 
 ## 作业契约
 

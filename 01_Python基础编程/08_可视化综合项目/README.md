@@ -6,10 +6,10 @@
 
 ## 学习顺序
 
-1. 运行 `08_Matplotlib_参考.ipynb` 和 `08_Seaborn_参考.ipynb`。
+1. 运行 `08_可视化综合项目.ipynb`。
 2. 对比折线图、柱状图和热力图适合表达的关系。
 3. 完成 `plot_weather`，不要调用 `plt.show()` 依赖桌面窗口。
-4. 运行 `python -m pytest 08_可视化综合项目/test_assignment_08_visualization.py -q`。
+4. 运行 `python -m pytest 08_可视化综合项目/test_assignment_08_visualization.py -q`，目标 1 项测试。
 
 ## 作业契约
 

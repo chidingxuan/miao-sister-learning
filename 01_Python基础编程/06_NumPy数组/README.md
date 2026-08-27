@@ -6,10 +6,10 @@
 
 ## 学习顺序
 
-1. 安装课程依赖并运行 `06_NumPy数组_参考.ipynb`。
+1. 安装课程依赖并运行 `06_NumPy数组.ipynb`。
 2. 观察 `shape`、`axis` 和数组切片结果。
 3. 完成按行归一化函数。
-4. 运行 `python -m pytest 06_NumPy数组/test_assignment_06_numpy.py -q`。
+4. 运行 `python -m pytest 06_NumPy数组/test_assignment_06_numpy.py -q`，目标 2 项测试。
 
 ## 作业契约
 

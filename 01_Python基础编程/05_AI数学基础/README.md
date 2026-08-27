@@ -13,9 +13,11 @@
 1. 运行 `05_AI数学基础.ipynb`。
 2. 手算一次 `y=(w-3)^2` 的梯度。
 3. 完成梯度下降和二维线性前向计算。
-4. 运行 `python -m pytest 05_AI数学基础/test_assignment_05_math.py -q`，目标 2 项测试。
+4. 运行 `python -m pytest 05_AI数学基础/test_assignment_05_math.py -q`，目标 3 项测试。
 
 ## 作业契约
+
+**允许修改**：只修改 `assignment_05_math.py` 中两个函数的函数体；不要修改接口或测试。数值参数使用 `int` 或 `float`，`steps` 是非负整数；`steps=0` 时应直接返回初始值。
 
 ### 作业一：让参数靠近目标
 

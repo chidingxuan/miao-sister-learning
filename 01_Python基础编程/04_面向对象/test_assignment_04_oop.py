@@ -14,3 +14,11 @@ def test_bank_account_rejects_overdraft():
     account = BankAccount("小🐱姐", 100)
     with pytest.raises(ValueError):
         account.withdraw(101)
+
+
+def test_bank_account_rejects_non_positive_amounts():
+    account = BankAccount("小🐱姐", 100)
+    with pytest.raises(ValueError):
+        account.deposit(0)
+    with pytest.raises(ValueError):
+        account.withdraw(-10)

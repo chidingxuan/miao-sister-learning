@@ -13,9 +13,11 @@
 1. 安装课程依赖并运行 `06_NumPy数组.ipynb`。
 2. 观察 `shape`、`axis` 和数组切片结果。
 3. 完成按行归一化函数。
-4. 运行 `python -m pytest 06_NumPy数组/test_assignment_06_numpy.py -q`，目标 2 项测试。
+4. 运行 `python -m pytest 06_NumPy数组/test_assignment_06_numpy.py -q`，目标 3 项测试。
 
 ## 作业契约
+
+**允许修改**：只修改 `assignment_06_numpy.py` 中 `normalize_rows` 的函数体；不要修改接口或测试。输入是每行总和均不为 0 的二维数值数组；输出必须是形状相同的 `numpy.ndarray`。本作业不要求处理零和行。
 
 ### 你要完成什么
 

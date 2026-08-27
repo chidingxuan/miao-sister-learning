@@ -17,6 +17,8 @@
 
 ## 作业契约
 
+**允许修改**：只修改 `assignment_08_visualization.py` 中 `plot_weather` 的函数体；不要修改数据或测试。输入 CSV 必须含 `ymd` 和 `bWendu`；输出路径由调用者提供。生成的文件必须是可读取、尺寸合理的 PNG 图像。
+
 ### 你要完成什么
 
 完成 `plot_weather(csv_path, output_path)`。它把天气表中的日期和白天最高温画成折线图，并真正保存为一张 PNG，供报告或网页使用。

@@ -11,11 +11,13 @@
 ## 学习顺序
 
 1. 先阅读 Pandas 的 Series 和 DataFrame 说明。
-2. 运行 `07_Pandas数据分析.ipynb`，观察 `loc`、`iloc`、`describe` 和缺失值处理。
+2. 运行 `07_Pandas数据分析.ipynb`，观察 Series、DataFrame、温度清理、`loc` 筛选和统计。
 3. 使用同目录的 `TianQi.csv` 完成统计摘要。
 4. 运行 `python -m pytest 07_Pandas数据分析/test_assignment_07_pandas.py -q`，目标 1 项测试。
 
 ## 作业契约
+
+**允许修改**：只修改 `assignment_07_pandas.py` 中 `weather_summary` 的函数体；不要修改 CSV、函数接口或测试。输入文件必须含 `bWendu` 和 `aqi` 列；本作业使用提供的完整本地数据，不要求额外处理缺失列或缺失值。
 
 ### 你要完成什么
 

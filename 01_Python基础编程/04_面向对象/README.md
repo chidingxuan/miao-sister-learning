@@ -13,9 +13,11 @@
 1. 运行 `04_面向对象.ipynb`，观察 `self`、初始化方法和方法调用。
 2. 区分“账户余额”这一状态与“存款、取款”这些行为。
 3. 完成 `BankAccount`。
-4. 运行 `python -m pytest 04_面向对象/test_assignment_04_oop.py -q`，目标 2 项测试。
+4. 运行 `python -m pytest 04_面向对象/test_assignment_04_oop.py -q`，目标 3 项测试。
 
 ## 作业契约
+
+**允许修改**：只修改 `assignment_04_oop.py` 中 `BankAccount` 类的方法体；不要修改类名、方法名、参数或测试。账户金额使用 `int` 或 `float`；存取金额必须大于 0，否则抛出 `ValueError`；取款超过余额也抛出 `ValueError`。
 
 ### 你要完成什么
 

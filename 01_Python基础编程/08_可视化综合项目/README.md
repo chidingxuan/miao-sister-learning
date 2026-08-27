@@ -17,4 +17,12 @@
 
 ## 作业契约
 
-`plot_weather(csv_path: str, output_path: str) -> str` 读取天气 CSV，绘制日期与白天温度折线图，将图片保存到 `output_path`，并返回该路径。函数应使用无界面后端，适合自动测试和服务器环境。
+### 你要完成什么
+
+完成 `plot_weather(csv_path, output_path)`。它把天气表中的日期和白天最高温画成折线图，并真正保存为一张 PNG，供报告或网页使用。
+
+- `csv_path`：输入天气 CSV 的路径；`output_path`：调用者指定的图片保存路径。
+- 读取数据后，将 `bWendu` 中的 `℃` 去掉并转成数字；横轴使用 `ymd`，纵轴使用清理后的 `bWendu`。
+- 创建 `figure` 和 `axis`，绘制折线，设置标题、横轴和纵轴标签，调用 `savefig(output_path)`，最后 `close(figure)`。
+- 返回值必须是 `output_path`，让调用者知道图片保存在哪里。
+- 验收重点：生成的是可读取的有效图片；不能只返回路径而没有保存文件，也不要依赖 `plt.show()`。

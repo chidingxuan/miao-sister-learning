@@ -17,4 +17,13 @@
 
 ## 作业契约
 
-`BankAccount(owner, balance=0)` 保存账户名和余额；`deposit(amount)` 增加余额；`withdraw(amount)` 在余额足够时扣款；`get_balance()` 返回当前余额。金额必须为正数，余额不足时取款失败并抛出 `ValueError`。
+### 你要完成什么
+
+完成 `BankAccount` 类。它模拟一个简化账户，让余额这份数据只能通过对象的方法管理，用来练习“状态”和“行为”如何放在同一个对象中。
+
+- `BankAccount(owner, balance=0)`：创建账户，把账户名和初始余额保存为实例属性。
+- `deposit(amount)`：存入正数金额，更新余额并返回新余额。
+- `withdraw(amount)`：余额足够时扣款并返回新余额；余额不足时抛出 `ValueError`。
+- `get_balance()`：只读取并返回当前余额，不改变状态。
+- 调用流程示例：创建余额 100 的账户，存入 50 后余额应为 150，再取出 20 后应为 130。
+- 验收重点：状态保存在每个实例自己的 `self` 属性上，不能使用全局变量。

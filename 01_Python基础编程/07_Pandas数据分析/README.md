@@ -17,4 +17,12 @@
 
 ## 作业契约
 
-`weather_summary(csv_path: str) -> dict[str, float]` 读取 CSV，去掉最高温和最低温中的 `℃`，返回 `average_high`、`lowest_high`、`average_aqi` 三个数值键。
+### 你要完成什么
+
+完成 `weather_summary(csv_path)`。它把一份天气 CSV 从“带单位、暂时不能直接计算的表格”清理成三个可用统计结果。
+
+- `csv_path`：CSV 文件路径；用 `pd.read_csv(csv_path)` 读取，不要写死文件名。
+- `bWendu` 是带 `℃` 的白天最高温文本；先去掉单位，再转换为 `float`。
+- 返回字典：`average_high` 是平均最高温，`lowest_high` 是所有最高温中的最低值，`average_aqi` 是平均空气质量指数。
+- 完成步骤：读取 → 查看列 → 清理 `bWendu` → 调用 `mean()`/`min()` → 创建字典 → 返回。
+- 验收重点：三个结果都是数字；函数使用传入路径，不依赖当前固定文件名。

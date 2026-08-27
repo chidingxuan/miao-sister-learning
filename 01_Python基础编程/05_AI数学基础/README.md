@@ -17,4 +17,17 @@
 
 ## 作业契约
 
-`gradient_descent(initial, target, learning_rate, steps) -> float` 从 `initial` 开始，使参数逼近 `target`；`linear_forward(features, weights, bias) -> float` 计算特征与权重的点积再加偏置。
+### 作业一：让参数靠近目标
+
+完成 `gradient_descent(initial, target, learning_rate, steps)`。它模拟模型训练：从初始参数开始，按梯度方向反复调整，最后返回更新后的参数。
+
+- `initial` 是起点，`target` 是希望靠近的值，`learning_rate` 是每步大小，`steps` 是更新次数。
+- 每一步计算 `gradient = 2 * (current - target)`，再执行 `current = current - learning_rate * gradient`。
+- 示例：从 5.0 向 3.0 更新，合适步长下结果应越来越接近 3.0。
+
+### 作业二：完成一次线性预测
+
+完成 `linear_forward(features, weights, bias)`，计算“对应元素相乘后求和，再加偏置”。
+
+- 示例：`features=[1,2]`、`weights=[0.1,0.2]`、`bias=0.5`，返回 `1.0`。
+- 验收重点：按参数进行计算并返回数字，不打印结果、不写死答案。

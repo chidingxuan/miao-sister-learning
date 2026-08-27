@@ -1,0 +1,16 @@
+import pytest
+
+from assignment_04_oop import BankAccount
+
+
+def test_bank_account_updates_state_through_methods():
+    account = BankAccount("缪姐", 100)
+    assert account.deposit(50) == 150
+    assert account.withdraw(40) == 110
+    assert account.get_balance() == 110
+
+
+def test_bank_account_rejects_overdraft():
+    account = BankAccount("缪姐", 100)
+    with pytest.raises(ValueError):
+        account.withdraw(101)
